@@ -1,0 +1,11 @@
+.keypad {
+	display: grid;
+	gap: 8px;
+}
+.row {
+	display: flex;
+	gap: 8px;
+}
+.zero {
+	flex: 2;
+}
